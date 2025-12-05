@@ -1,0 +1,66 @@
+{
+  "agent_type": "QLearningAgent",
+  "theta_shape": [
+    4
+  ],
+  "hyperparameters": {
+    "epsilon": 0.04999999999999999,
+    "alpha": 0.010000000000000002,
+    "gamma": 0.99,
+    "action_cap": 1000
+  },
+  "training_stats": {
+    "episodes": 1000,
+    "checkpoints": [
+      {
+        "episode": 200,
+        "eval": {
+          "wins": 100,
+          "total": 100,
+          "win_rate": 1.0,
+          "avg_tries": 3.74
+        }
+      },
+      {
+        "episode": 400,
+        "eval": {
+          "wins": 100,
+          "total": 100,
+          "win_rate": 1.0,
+          "avg_tries": 3.77
+        }
+      },
+      {
+        "episode": 600,
+        "eval": {
+          "wins": 96,
+          "total": 100,
+          "win_rate": 0.96,
+          "avg_tries": 3.85
+        }
+      },
+      {
+        "episode": 800,
+        "eval": {
+          "wins": 98,
+          "total": 100,
+          "win_rate": 0.98,
+          "avg_tries": 3.72
+        }
+      },
+      {
+        "episode": 1000,
+        "eval": {
+          "wins": 100,
+          "total": 100,
+          "win_rate": 1.0,
+          "avg_tries": 3.69
+        }
+      }
+    ],
+    "final_win_rate": 0.98,
+    "final_avg_tries": 3.757,
+    "epsilon": 0.04999999999999999,
+    "alpha": 0.010000000000000002
+  }
+}

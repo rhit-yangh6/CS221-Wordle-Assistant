@@ -1,0 +1,4 @@
+[
+  {"target": "apple", "steps": [["crane","01200"], ["stomp","10010"], ["appel","22222"]]},
+  {"target": "spite", "steps": [["soare","01020"], ["stint","21000"], ["spite","22222"]]}
+]
